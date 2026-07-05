@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poojaghar — UI/UX Design System</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="phone-frame">
+    <div class="status-bar">
+      <span>9:41</span>
+      <span class="status-icons">●●●</span>
+    </div>
+
+    <!-- Screen container: JS toggles visibility -->
+    <div id="screen-home" class="screen active">
+      <header class="app-header">
+        <div class="logo-mark">🪔</div>
+        <div>
+          <h1>Poojaghar</h1>
+          <p class="tagline">Tradition, guided by technology</p>
+        </div>
+      </header>
+
+      <section class="quick-actions">
+        <button class="action-card" data-nav="ritual-guide">
+          <span class="icon">🧠</span>
+          <span>AI Ritual Guide</span>
+        </button>
+        <button class="action-card" data-nav="calendar">
+          <span class="icon">📅</span>
+          <span>Festival Calendar</span>
+        </button>
+        <button class="action-card" data-nav="samagri">
+          <span class="icon">🛍️</span>
+          <span>Samagri List</span>
+        </button>
+        <button class="action-card" data-nav="panditji">
+          <span class="icon">🙏</span>
+          <span>Book Panditji</span>
+        </button>
+      </section>
+
+      <section class="upcoming">
+        <h2>Upcoming Festival</h2>
+        <div class="festival-card">
+          <div class="festival-date">
+            <span class="day">14</span>
+            <span class="month">Aug</span>
+          </div>
+          <div class="festival-info">
+            <h3>Raksha Bandhan</h3>
+            <p>Auspicious time: 10:32 AM – 8:52 PM</p>
+          </div>
+        </div>
+      </section>
+
+      <nav class="bottom-nav">
+        <button class="nav-item active" data-nav="home">🏠<span>Home</span></button>
+        <button class="nav-item" data-nav="calendar">📅<span>Calendar</span></button>
+        <button class="nav-item" data-nav="panditji">🎥<span>Live Puja</span></button>
+        <button class="nav-item" data-nav="kids">🧒<span>Kids</span></button>
+        <button class="nav-item" data-nav="profile">👤<span>Profile</span></button>
+      </nav>
+    </div>
+
+    <!-- Ritual Guide Screen -->
+    <div id="screen-ritual-guide" class="screen">
+      <header class="sub-header">
+        <button class="back-btn" data-nav="home">←</button>
+        <h2>AI Ritual Guide</h2>
+      </header>
+      <div class="filter-row">
+        <select><option>Region: Any</option><option>Tamil</option><option>Bengali</option><option>Gujarati</option><option>Marathi</option></select>
+        <select><option>Language: English</option><option>Hindi</option><option>Kannada</option></select>
+      </div>
+      <div class="ritual-list">
+        <div class="ritual-item">
+          <span class="ritual-emoji">🕉️</span>
+          <div><h4>Satyanarayan Katha</h4><p>Full narration & vidhi, ~90 mins</p></div>
+        </div>
+        <div class="ritual-item">
+          <span class="ritual-emoji">🏠</span>
+          <div><h4>Griha Pravesh</h4><p>New home entrance ceremony</p></div>
+        </div>
+        <div class="ritual-item">
+          <span class="ritual-emoji">🐘</span>
+          <div><h4>Ganesh Puja</h4><p>Daily & festival variants</p></div>
+        </div>
+        <div class="ritual-item">
+          <span class="ritual-emoji">💰</span>
+          <div><h4>Lakshmi Puja</h4><p>Diwali special vidhi</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Calendar Screen -->
+    <div id="screen-calendar" class="screen">
+      <header class="sub-header">
+        <button class="back-btn" data-nav="home">←</button>
+        <h2>Festival Calendar</h2>
+      </header>
+      <div class="calendar-list">
+        <div class="cal-row"><span class="cal-badge">15 Jul</span><span>Guru Purnima</span></div>
+        <div class="cal-row"><span class="cal-badge">14 Aug</span><span>Raksha Bandhan</span></div>
+        <div class="cal-row"><span class="cal-badge">26 Aug</span><span>Janmashtami</span></div>
+        <div class="cal-row"><span class="cal-badge">14 Sep</span><span>Ganesh Chaturthi</span></div>
+        <div class="cal-row"><span class="cal-badge">2 Oct</span><span>Navratri Begins</span></div>
+      </div>
+    </div>
+
+    <!-- Samagri Screen -->
+    <div id="screen-samagri" class="screen">
+      <header class="sub-header">
+        <button class="back-btn" data-nav="home">←</button>
+        <h2>Samagri List</h2>
+      </header>
+      <p class="section-note">For: Ganesh Puja (Home, Marathi tradition)</p>
+      <ul class="samagri-list">
+        <li><input type="checkbox"> Ganesh idol (clay)</li>
+        <li><input type="checkbox"> Red hibiscus flowers</li>
+        <li><input type="checkbox"> Durva grass</li>
+        <li><input type="checkbox"> Modak (21 pieces)</li>
+        <li><input type="checkbox"> Incense sticks & camphor</li>
+        <li><input type="checkbox"> Coconut & betel leaves</li>
+        <li><input type="checkbox"> Red cloth (asan)</li>
+      </ul>
+    </div>
+
+    <!-- Panditji Booking Screen -->
+    <div id="screen-panditji" class="screen">
+      <header class="sub-header">
+        <button class="back-btn" data-nav="home">←</button>
+        <h2>Book Live Panditji</h2>
+      </header>
+      <div class="pandit-card">
+        <div class="pandit-avatar">🧑‍🦳</div>
+        <div>
+          <h4>Pandit Ramesh Sharma</h4>
+          <p>Hindi, Sanskrit · ⭐ 4.9 (320 pujas)</p>
+        </div>
+        <button class="book-btn">Book</button>
+      </div>
+      <div class="pandit-card">
+        <div class="pandit-avatar">🧑‍🦱</div>
+        <div>
+          <h4>Pandit Krishnan Iyer</h4>
+          <p>Tamil, Sanskrit · ⭐ 4.8 (210 pujas)</p>
+        </div>
+        <button class="book-btn">Book</button>
+      </div>
+      <div class="pandit-card">
+        <div class="pandit-avatar">🧑</div>
+        <div>
+          <h4>Pandit Anil Joshi</h4>
+          <p>Marathi, Hindi · ⭐ 4.9 (450 pujas)</p>
+        </div>
+        <button class="book-btn">Book</button>
+      </div>
+    </div>
+
+    <!-- Kids Mode Screen -->
+    <div id="screen-kids" class="screen">
+      <header class="sub-header kids-header">
+        <button class="back-btn" data-nav="home">←</button>
+        <h2>Kids Learning Mode 🎈</h2>
+      </header>
+      <div class="kids-card">
+        <h3>🪔 Why do we light a diya?</h3>
+        <p>Light represents knowledge, and darkness represents ignorance. Let's learn the story!</p>
+        <button class="play-btn">▶ Play Story</button>
+      </div>
+      <div class="kids-card">
+        <h3>🐘 Ganesha's Favorite Sweet</h3>
+        <p>Discover why Modak is offered to Lord Ganesha with a fun animated tale.</p>
+        <button class="play-btn">▶ Play Story</button>
+      </div>
+    </div>
+
+    <!-- Profile Screen -->
+    <div id="screen-profile" class="screen">
+      <header class="sub-header">
+        <button class="back-btn" data-nav="home">←</button>
+        <h2>Profile</h2>
+      </header>
+      <div class="profile-block">
+        <div class="profile-avatar">👤</div>
+        <h3>Sanskar Mishra</h3>
+        <p>Free Plan · Marathi tradition</p>
+        <button class="upgrade-btn">Upgrade to Premium ✨</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
